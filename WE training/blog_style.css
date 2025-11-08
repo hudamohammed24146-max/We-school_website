@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6; 
+    color: #333;
+}
+
+.site-header {
+    background-color: #1a4d95; 
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.blog-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+
+.blog-post {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-post:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.post-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.blog-post h2,
+.blog-post p,
+.blog-post .read-more-button {
+    padding: 0 20px;
+}
+
+.post-title {
+    font-size: 1.4em;
+    color: #1a4d95; 
+    margin: 15px 0 10px 0;
+}
+
+.post-excerpt {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.read-more-button {
+    display: inline-block;
+    background-color:#1a4d95; 
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 0 0 8px 0; 
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: auto;
+}
+
+.read-more-button:hover {
+    background-color: rgb(57, 6, 102);
+}
+
+.site-footer {
+    background-color: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
+
+
+
+@media (max-width: 768px) {
+    
+    .blog-container {
+        grid-template-columns: 1fr; 
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .site-header {
+        padding: 30px 15px;
+    }
+
+    .site-header h1 {
+        font-size: 2em;
+    }
+    
+    .blog-post {
+        margin-bottom: 0;
+    }
+}

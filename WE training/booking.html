@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Request - We School for Applied Technology</title>
+    <link rel="stylesheet" href="./booking_style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>WE SCHOOL FOR APPLIED TECHNOLOGY</h1>
+        <p class="slogan">Shaping Tomorrow's Technologists Today</p>
+
+        <form action="#" method="POST">
+            <h2>1. Applicant Information</h2>
+
+            <div class="form-group-flex">
+                <div class="form-group">
+                    <label for="name">Student Full Name (Text):</label>
+                    <input type="text" id="name" name="name" required placeholder="First and Last Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate">Date of Birth (Date):</label>
+                    <input type="date" id="birthdate" name="birthdate" required>
+                </div>
+            </div>
+
+            <div class="form-group-flex">
+                <div class="form-group">
+                    <label for="grade_apply">Grade Applying For (Number):</label>
+                    <input type="number" id="grade_apply" name="grade_apply" min="7" max="12" required
+                        placeholder="e.g., 10">
+                </div>
+
+                <div class="form-group">
+                    <label for="program">Preferred Technology Program (Select):</label>
+                    <select id="program" name="program" required>
+                        <option value="" disabled selected>-- Select a Tech Track --</option>
+                        <option value="programming">Programming</option>
+                        <option value="network">Networking</option>
+                        <option value="telecommunication">Telecommunication</option>
+                        <option value="ai">Artificial Intelligence (AI)</option>
+                    </select>
+                </div>
+            </div>
+
+            <hr>
+
+            <h2>2. Parent/Guardian Details</h2>
+
+            <div class="form-group-flex">
+                <div class="form-group">
+                    <label for="parent_email">Parent Email (Email):</label>
+                    <input type="email" id="parent_email" name="parent_email" required placeholder="parent@domain.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="parent_phone">Parent Phone Number (Number):</label>
+                    <input type="text" id="parent_phone" name="parent_phone" required placeholder="e.g., 01xxxxxxxxx">
+                </div>
+            </div>
+
+            <div class="form-group-flex">
+                <div class="form-group" style="flex: 1 1 100%;">
+                    <label for="notes">Reason for Choosing We School (Textarea):</label>
+                    <textarea id="notes" name="notes"
+                        placeholder="Explain your interest in Applied Technology..."></textarea>
+                </div>
+            </div>
+
+            <hr>
+
+            <h2>3. Application Checklist</h2>
+
+            <div class="form-group">
+                <label for="transcript">Upload Previous Transcript/Report (File):</label>
+                <input type="file" id="transcript" name="transcript" accept=".pdf,.doc,.docx">
+            </div>
+
+            <div class="form-group">
+                <label>How did you hear about us? (Radio):</label>
+                <div class="options-group">
+                    <input type="radio" id="online" name="source" value="online" checked>
+                    <label for="online">Online Ad</label>
+
+                    <input type="radio" id="referral" name="source" value="referral">
+                    <label for="referral">Referral</label>
+
+                    <input type="radio" id="event" name="source" value="event">
+                    <label for="event">School Event</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="options-group" style="flex-direction: column; gap: 10px;">
+                    <label>Required Consents (Checkbox):</label>
+                    <div>
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I confirm the information is accurate and agree to **Application
+                            Terms**.</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="tour" name="tour">
+                        <label for="tour">I would like to schedule a campus tour.</label>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-button">Submit Admission Request</button>
+        </form>
+    </div>
+</body>
+
+</html>
